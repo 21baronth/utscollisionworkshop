@@ -1,6 +1,18 @@
 # Baron's Under the Sand Collision Workshop
 
-Version **1.0.4** is a Windows editor for vehicle collision in *UNDER the SAND*. Load a stock or modded vehicle, edit its collision shapes in a 3D preview, and export a separate PAK patch.
+[**Open Collision Workshop in your browser**](https://21baronth.github.io/utscollisionworkshop/)
+
+Load a stock or modded *UNDER the SAND* vehicle, edit its collision shapes in a 3D preview, and export a separate PAK patch. The Windows editor is also available from this repository.
+
+## Browser edition
+
+Try the built-in practice pickup or choose **Open PAK** and select a vehicle mod, the stock `UnderTheSandREDUX-WindowsNoEditor.pak`, or the game's Paks folder. Pick a vehicle body from the list. The browser reads the selected files locally. It downloads the Python runtime and geometry libraries as needed. Allow time for the first import.
+
+Drag parts to move them and use the colored handles to resize. The display menu controls shading, wireframe and visibility. **Save project** downloads editable JSON. Reopen it with **Open project** and select the same source PAK if prompted. Browser projects store the PAK filename. For the Windows 1.0.4 editor, set the JSON source field to the full local archive path. The practice pickup has its own project format and cannot produce a game patch.
+
+**Export PAK** downloads a patch for the imported vehicle. Existing convex hulls can be transformed or disabled. Generating new PhysX convex hulls, copying them and exporting projects containing newly cooked hulls require the Windows editor and the game's native libraries. The browser supports box merging, coarse simplification and mesh fill.
+
+Use a WebGL 2 browser with graphics acceleration enabled. To run locally, start `python -m http.server 8000 --bind 127.0.0.1` from this directory and open `http://127.0.0.1:8000/`. The static site runs from the root of the main branch on GitHub Pages. Three.js r160 and its convex geometry helpers are included under [the MIT license](web/vendor/LICENSE). The web worker loads Pyodide 0.28.3 from jsDelivr.
 
 ## Run from source
 
