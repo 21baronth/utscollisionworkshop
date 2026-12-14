@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vendor/
+dist/
+runtime/
+exports/
+settings.json
+last_error.txt
+*.collision.json
+*.pak
+*.pak.tmp
+*.uasset
+*.uexp
+*.ubulk
+*.png
+.env
