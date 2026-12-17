@@ -1,5 +1,7 @@
 # Baron's Under the Sand Collision Workshop
 
+> Unofficial community project by 21baronth. Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3857664895) and the [project guidelines](MODDING_POLICY.md) before use or distribution.
+
 [**Baron's Mod Hub**](https://21baronth.github.io/utsmods/) · Browse all UNDER the SAND mods and tools
 
 [**Open Collision Workshop in your browser**](https://21baronth.github.io/utscollisionworkshop/)
